@@ -292,6 +292,9 @@ export const resumeConfig: ResumeConfig = {
   hobbies: [
     {
       title: { fr: 'Photographie naturaliste et macro', en: 'Wildlife and Macro Photography' },
+      details: [
+        { fr: 'Je photographie régulièrement en macro les reptiles, amphibiens et insectes que je croise lors de mon travail de terrain ou de mes sorties personnelles.', en: 'I often take macro shots of the reptiles, amphibians, and insects I spot while working on field or out in nature' },
+      ],
     },
     {
       title: { fr: 'Herpétologie', en: 'Herpetology' },
