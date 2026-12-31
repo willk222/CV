@@ -9,8 +9,8 @@ export const resumeConfig: ResumeConfig = {
       en: 'Wildlife Survey Ecologist',
     },
     subtitle: {
-      fr: 'Herpétofaune · Rhopalocères · Orthoptères · Odonates',
-      en: 'Herpetofauna · Butterflies · Orthoptera · Odonata',
+      fr: 'Herpétofaune · Rhopalocères · Orthoptères · Odonates · Avifaune',
+      en: 'Herpetofauna · Butterflies · Orthoptera · Odonata · Birds',
     },
     location: 'Châlons-en-Champagne, France',
   },
@@ -84,7 +84,6 @@ export const resumeConfig: ResumeConfig = {
         { name: { fr: 'Rhopalocères', en: 'Butterflies' }, color: '#D9A441' },
         { name: { fr: 'Orthoptères', en: 'Orthoptera' }, color: '#78934A' },
         { name: { fr: 'Odonates', en: 'Odonata' }, color: '#4B91A8' },
-        { name: { fr: 'Connaissances générales de base sur d’autres ptérygotes', en: 'Basic general knowledge of other pterygote insects' }, color: '#78934A' },
       ],
     },
     {
@@ -117,7 +116,7 @@ export const resumeConfig: ResumeConfig = {
       title: { fr: 'Qualités personnelles', en: 'Personal Qualities' },
       type: 'text',
       items: [
-        { name: { fr: 'Autonomie, rigueur, curiosité, patience, ponctualité, écoute et discrétion', en: 'Autonomy, attention to detail, curiosity, patience, punctuality, attentive listening and discretion' } },
+        { name: { fr: 'Rigueur, curiosité, écoute', en: 'Attention to detail, curiosity, attentive listening' } },
       ],
     },
   ],
@@ -142,30 +141,32 @@ export const resumeConfig: ResumeConfig = {
         tasks: {
           fr: [
             'Diagnostic de la faune pour des projets ENR',
-            'Analyse des résultats et synthèse, définition des enjeux',
+            'Rédaction du Volet Naturel de l’Étude d’Impact',
+            'Analyse des résultats, synthèse et définition des enjeux',
             'Suivi en exploitation de l’avifaune',
+            'Prédiagnostic écologique',
+            'Amélioration des pratiques d’inventaire de l’entomofaune',
           ],
           en: [
             'Fauna assessments for renewable energy projects',
+            'Writing the ecological section of the environmental impact assessment',
             'Analysing and summarising results, and identifying conservation stakes',
             'Operational-phase bird monitoring',
+            'Preliminary ecological assessments',
+            'Improving entomofauna survey practices',
           ],
         },
         training: {
           fr: [
-            'Prédiagnostic écologique',
             'Suivi POPAmphibien sur la Montagne de Reims',
             'Création d’un protocole de suivi acoustique passif de l’avifaune',
-            'Amélioration des pratiques d’inventaire de l’entomofaune',
             'Recherches de gîtes à chiroptères',
             'Co-création d’un quiz d’entraînement naturaliste',
             'Représentation d’Auddicé aux événements naturalistes locaux',
           ],
           en: [
-            'Preliminary ecological assessments',
             'POPAmphibien monitoring in the Montagne de Reims',
             'Creating a passive acoustic monitoring protocol for birds',
-            'Improving entomofauna survey practices',
             'Searching for bat roosts',
             'Co-creating a naturalist training quiz',
             'Representing Auddicé at local naturalist events',
@@ -181,8 +182,8 @@ export const resumeConfig: ResumeConfig = {
       type: { fr: 'Stage', en: 'Internship' },
       period: { fr: 'Mars 2025 – Juin 2025', en: 'March 2025 – June 2025' },
       description: {
-        fr: 'Inventaires POPReptile et POPAmphibien.',
-        en: 'POPReptile and POPAmphibien surveys.',
+        fr: 'Inventaires sur les reptiles et amphibiens.',
+        en: 'Reptile and amphibian surveys.',
       },
       techs: ['POPReptile', 'POPAmphibien'],
       details: {
@@ -285,18 +286,7 @@ export const resumeConfig: ResumeConfig = {
         fr: 'Option Biotechnologies – Mention Bien',
         en: 'Biotechnology specialisation – With Honours',
       },
-      period: '2020',
-    },
-  ],
-  projects: [
-    {
-      id: 'voyage-herpetologique-vietnam',
-      title: { fr: 'Voyage herpétologique au Vietnam', en: 'Herpetological Trip to Vietnam' },
-      description: {
-        fr: 'Voyage naturaliste de 20 jours en 2026 consacré à la découverte et à l’observation de la biodiversité herpétologique vietnamienne.',
-        en: 'A 20-day naturalist trip in 2026 focused on discovering and observing the herpetological diversity of Vietnam.',
-      },
-      techs: [],
+      period: '2020 - 2021',
     },
   ],
   hobbies: [
@@ -339,6 +329,12 @@ export const resumeConfig: ResumeConfig = {
         { fr: 'Transmission de données naturalistes sur iNaturalist et Faune-France', en: 'Sharing wildlife observations through iNaturalist and Faune-France' },
       ],
     },
+    {
+      title: { fr: 'Voyage herpétologique au Vietnam', en: 'Herpetological Trip to Vietnam' },
+      details: [
+        { fr: 'Voyage naturaliste de 20 jours au Nord-Vietnam en 2026 consacré à la découverte et à l’observation de la biodiversité herpétologique', en: 'A 20-day naturalist trip to northern Vietnam in 2026 focused on discovering and observing herpetological diversity' },
+      ],
+    },
   ],
   theme: {
     preset: 'warm',
@@ -365,4 +361,10 @@ export const resumeConfig: ResumeConfig = {
       downloadPdf: { fr: 'Télécharger le PDF', en: 'Download PDF' },
     },
   },
+}
+
+// Accroche affichée sous le sous-titre
+export const accroche = {
+  fr: 'Chargé d’études faune chez Auddicé, je réalise des diagnostics pour des projets ENR, de l’inventaire de terrain à la rédaction du volet naturel de l’étude d’impact.',
+  en: 'Wildlife survey ecologist at Auddicé, I carry out fauna assessments for renewable energy projects, from field surveys to the ecological section of the impact assessment.',
 }
