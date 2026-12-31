@@ -9,8 +9,8 @@ export const resumeConfig: ResumeConfig = {
       en: 'Wildlife Survey Ecologist',
     },
     subtitle: {
-      fr: 'Herpétologie · Entomofaune · Avifaune · Photographie naturaliste',
-      en: 'Herpetology · Entomofauna · Ornithology · Wildlife Photography',
+      fr: 'Herpétofaune · Rhopalocères · Orthoptères · Odonates',
+      en: 'Herpetofauna · Butterflies · Orthoptera · Odonata',
     },
     location: 'Châlons-en-Champagne, France',
   },
@@ -38,8 +38,8 @@ export const resumeConfig: ResumeConfig = {
       title: { fr: 'Langues', en: 'Languages' },
       type: 'languages',
       items: [
-        { name: { fr: 'Français', en: 'French' }, level: { fr: 'Langue maternelle', en: 'Native' } },
-        { name: { fr: 'Anglais', en: 'English' }, level: { fr: 'Bilingue', en: 'Bilingual' } },
+        { name: { fr: 'Français', en: 'French' }, level: { fr: '(langue maternelle)', en: '(native)' } },
+        { name: { fr: 'Anglais', en: 'English' }, level: { fr: '(bilingue)', en: '(bilingual)' } },
       ],
     },
     {
@@ -58,7 +58,7 @@ export const resumeConfig: ResumeConfig = {
         { name: 'GBIF', color: '#4B6B4B' },
         { name: 'Faune-France', color: '#D86A32' },
         { name: 'iNaturalist', color: '#74AC00' },
-        { name: 'VNEI', color: '#8B654A' },
+        { name: { fr: 'Volet naturel de l’étude d’impact', en: 'Ecological impact assessment' }, color: '#8B654A' },
       ],
     },
     {
@@ -74,8 +74,7 @@ export const resumeConfig: ResumeConfig = {
       title: { fr: 'Expertise herpétologique', en: 'Herpetological Expertise' },
       type: 'text',
       items: [
-        { name: { fr: 'Bonne connaissance de la faune herpétologique française', en: 'Good knowledge of French herpetofauna' } },
-        { name: { fr: 'Bonne connaissance des aménagements et de la gestion des milieux favorables aux reptiles et aux amphibiens', en: 'Good knowledge of habitat management and habitat enhancements benefiting reptiles and amphibians' } },
+        { name: { fr: 'Bonne connaissance de la faune herpétologique française, des aménagements et gestions favorables aux reptiles et aux amphibiens', en: 'Good knowledge of French herpetofauna, and of habitat enhancements and management benefiting reptiles and amphibians' } },
       ],
     },
     {
@@ -85,15 +84,16 @@ export const resumeConfig: ResumeConfig = {
         { name: { fr: 'Rhopalocères', en: 'Butterflies' }, color: '#D9A441' },
         { name: { fr: 'Orthoptères', en: 'Orthoptera' }, color: '#78934A' },
         { name: { fr: 'Odonates', en: 'Odonata' }, color: '#4B91A8' },
+        { name: { fr: 'Connaissances générales de base sur d’autres ptérygotes', en: 'Basic general knowledge of other pterygote insects' }, color: '#78934A' },
       ],
     },
     {
-      title: { fr: 'Avifaune', en: 'Bird Surveys' },
+      title: { fr: 'Ornithologie', en: 'Ornithology' },
       type: 'badges',
       items: [
         { name: 'IPA', color: '#477A9B' },
         { name: { fr: 'Comptages migratoires', en: 'Migration counts' }, color: '#477A9B' },
-        { name: 'Wetland', color: '#477A9B' },
+        { name: { fr: 'Comptages Wetland', en: 'Wetland counts' }, color: '#477A9B' },
       ],
     },
     {
@@ -129,32 +129,49 @@ export const resumeConfig: ResumeConfig = {
       type: { fr: 'CDI', en: 'Permanent position' },
       period: { fr: 'Juillet 2025 – Aujourd’hui', en: 'July 2025 – Present' },
       description: {
-        fr: 'Réalisation d’inventaires naturalistes dans le cadre d’études d’impact, synthèse et rédaction de VNEI.',
+        fr: 'Réalisation d’inventaires naturalistes dans le cadre d’études d’impact, synthèse et rédaction du VNEI.',
         en: 'Carrying out wildlife surveys for environmental impact assessments, and preparing and writing ecological assessment reports.',
       },
       techs: ['QGIS', 'QField', 'Word'],
       isHighlighted: true,
       details: {
         context: {
-          fr: 'Études naturalistes portant sur l’entomofaune, l’herpétofaune et l’avifaune.',
-          en: 'Ecological studies focusing on entomofauna, herpetofauna and birds.',
+          fr: 'Poste consacré au diagnostic de la faune pour des études d’impact.',
+          en: 'Role focused on fauna assessments for environmental impact studies.',
         },
         tasks: {
           fr: [
-            'Réalisation d’inventaires d’études d’impact : entomofaune, herpétofaune et avifaune',
-            'Synthèse et rédaction des Volets Naturels des Études d’Impact (VNEI)',
-            'Création, amélioration et standardisation de méthodes d’inventaires',
+            'Diagnostic de la faune pour des projets ENR',
+            'Analyse des résultats et synthèse, définition des enjeux',
+            'Suivi en exploitation de l’avifaune',
           ],
           en: [
-            'Conducting wildlife surveys for environmental impact assessments, covering entomofauna, herpetofauna and birds',
-            'Compiling findings and writing ecological sections of environmental impact assessments',
-            'Creating, improving and standardising survey methods',
+            'Fauna assessments for renewable energy projects',
+            'Analysing and summarising results, and identifying conservation stakes',
+            'Operational-phase bird monitoring',
           ],
         },
-        env: {
-          fr: 'Inventaires naturalistes / SIG / synthèse bibliographique / rédaction de VNEI',
-          en: 'Wildlife surveys / GIS / literature reviews / ecological impact assessment reporting',
+        training: {
+          fr: [
+            'Prédiagnostic écologique',
+            'Suivi POPAmphibien sur la Montagne de Reims',
+            'Création d’un protocole de suivi acoustique passif de l’avifaune',
+            'Amélioration des pratiques d’inventaire de l’entomofaune',
+            'Recherches de gîtes à chiroptères',
+            'Co-création d’un quiz d’entraînement naturaliste',
+            'Représentation d’Auddicé aux événements naturalistes locaux',
+          ],
+          en: [
+            'Preliminary ecological assessments',
+            'POPAmphibien monitoring in the Montagne de Reims',
+            'Creating a passive acoustic monitoring protocol for birds',
+            'Improving entomofauna survey practices',
+            'Searching for bat roosts',
+            'Co-creating a naturalist training quiz',
+            'Representing Auddicé at local naturalist events',
+          ],
         },
+        env: { fr: '', en: '' },
       },
     },
     {
@@ -164,8 +181,8 @@ export const resumeConfig: ResumeConfig = {
       type: { fr: 'Stage', en: 'Internship' },
       period: { fr: 'Mars 2025 – Juin 2025', en: 'March 2025 – June 2025' },
       description: {
-        fr: 'Participation aux inventaires standardisés des reptiles et des amphibiens et formulation de suggestions d’actions de gestion.',
-        en: 'Taking part in standardised reptile and amphibian surveys and suggesting habitat management actions.',
+        fr: 'Inventaires POPReptile et POPAmphibien.',
+        en: 'POPReptile and POPAmphibien surveys.',
       },
       techs: ['POPReptile', 'POPAmphibien'],
       details: {
@@ -175,26 +192,23 @@ export const resumeConfig: ResumeConfig = {
         },
         tasks: {
           fr: [
-            'Réalisation d’inventaires POPReptile',
-            'Réalisation d’inventaires POPAmphibien',
+            'Inventaires POPReptile et POPAmphibien sur plusieurs sites du département',
+            'Rédaction d’un rapport des suivis',
             'Formulation de suggestions d’actions de gestion',
           ],
           en: [
-            'Carrying out POPReptile monitoring surveys',
-            'Carrying out POPAmphibien monitoring surveys',
+            'POPReptile and POPAmphibien surveys at several sites across the Oise department',
+            'Writing a monitoring report',
             'Suggesting habitat management actions',
           ],
         },
-        env: {
-          fr: 'Protocoles POPReptile et POPAmphibien / inventaires de terrain',
-          en: 'POPReptile and POPAmphibien protocols / field surveys',
-        },
+        env: { fr: '', en: '' },
       },
     },
     {
       id: 'natagora-couleuvre-helvetique',
       company: { fr: 'Natagora – Belgique', en: 'Natagora – Belgium' },
-      role: { fr: 'Stagiaire – Étude sur la Couleuvre helvétique', en: 'Intern – Grass Snake Study' },
+      role: { fr: 'Étude des sites de ponte et CMR sur la Couleuvre helvétique', en: 'Grass snake egg-laying site study and capture-mark-recapture' },
       type: { fr: 'Stage', en: 'Internship' },
       period: { fr: 'Avril 2024 – Août 2024', en: 'April 2024 – August 2024' },
       description: {
@@ -204,23 +218,20 @@ export const resumeConfig: ResumeConfig = {
       techs: ['CMR'],
       details: {
         context: {
-          fr: 'Étude consacrée à l’écologie de la reproduction de la Couleuvre helvétique.',
-          en: 'Study focusing on the reproductive ecology of the grass snake.',
+          fr: 'Stage consacré à l’amélioration des connaissances sur la Couleuvre helvétique au sein des réserves naturelles de Natagora dans les Ardennes belges.',
+          en: 'Internship focused on improving knowledge of the grass snake in Natagora nature reserves in the Belgian Ardennes.',
         },
         tasks: {
           fr: [
             'Recherche et étude des sites de ponte',
-            'Participation à un protocole de capture-marquage-recapture (CMR)',
+            'Application d’un protocole de capture-marquage-recapture',
           ],
           en: [
             'Searching for and studying egg-laying sites',
-            'Taking part in a capture-mark-recapture (CMR) protocol',
+            'Applying a capture-mark-recapture protocol',
           ],
         },
-        env: {
-          fr: 'Prospections herpétologiques / recherche de sites de ponte / CMR',
-          en: 'Herpetological field surveys / egg-laying site searches / capture-mark-recapture',
-        },
+        env: { fr: '', en: '' },
       },
     },
   ],
@@ -236,7 +247,7 @@ export const resumeConfig: ResumeConfig = {
     },
     {
       school: { fr: 'Olivier Swift', en: 'Olivier Swift' },
-      degree: { fr: 'Identification acoustique et visuelle des Grenouilles vertes (Pelophylax)', en: 'Acoustic and Visual Identification of Green Frogs (Pelophylax)' },
+      degree: { fr: 'Identification acoustique et visuelle des Grenouilles vertes (𝘗𝘦𝘭𝘰𝘱𝘩𝘺𝘭𝘢𝘹)', en: 'Acoustic and Visual Identification of Green Frogs (𝘗𝘦𝘭𝘰𝘱𝘩𝘺𝘭𝘢𝘹)' },
       specialty: {
         fr: 'Identification acoustique, identification en main, taxonomie et biologie des espèces.',
         en: 'Acoustic identification, in-hand identification, taxonomy and species biology.',
@@ -291,9 +302,6 @@ export const resumeConfig: ResumeConfig = {
   hobbies: [
     {
       title: { fr: 'Photographie naturaliste et macro', en: 'Wildlife and Macro Photography' },
-      details: [
-        { fr: 'Photographie de la faune et de la biodiversité', en: 'Wildlife and biodiversity photography' },
-      ],
     },
     {
       title: { fr: 'Herpétologie', en: 'Herpetology' },
@@ -318,7 +326,7 @@ export const resumeConfig: ResumeConfig = {
       details: [
         { fr: 'Prospections locales au lac du Der et dans les étangs alentours (51)', en: 'Local surveys at Lac du Der and surrounding ponds (Marne, France)' },
         { fr: 'Pose d’enregistreur SMM2 et analyse acoustique passive des cris d’oiseaux migrateurs nocturnes', en: 'Deployment of an SMM2 recorder and passive acoustic analysis of nocturnal migratory bird calls' },
-        { fr: 'Comptages Wetland (2026)', en: 'Wetland counts (2026)' },
+        { fr: 'Comptages Wetland au lac du Der et sur la vallée de la Marne (2026)', en: 'Wetland counts at Lac du Der and in the Marne valley (2026)' },
         { fr: 'Comptage de migration à l’Angibourgère (49) en 2024', en: 'Migration count at Angibourgère (Maine-et-Loire, France) in 2024' },
       ],
     },
@@ -347,8 +355,8 @@ export const resumeConfig: ResumeConfig = {
     experience: {
       mainTasks: { fr: 'Missions principales :', en: 'Main responsibilities:' },
       moreTasks: { fr: 'autres missions...', en: 'more responsibilities...' },
-      training: { fr: 'Formations :', en: 'Training:' },
-      techEnv: { fr: 'Environnement technique :', en: 'Technical environment:' },
+      training: { fr: 'Missions secondaires :', en: 'Secondary responsibilities:' },
+      techEnv: { fr: '', en: '' },
       technologies: { fr: 'Outils et méthodes', en: 'Tools and methods' },
     },
     actions: {
